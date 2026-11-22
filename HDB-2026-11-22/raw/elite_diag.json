@@ -1,0 +1,74 @@
+{
+  "tool": "get_elite_diagnostic",
+  "args": {
+    "symbol": "HDB"
+  },
+  "isError": false,
+  "data": {
+    "symbol": "HDB",
+    "asOf": "2026-11-20",
+    "isHose": true,
+    "sectorId": 24,
+    "hasData": true,
+    "openEpisode": {
+      "entryDate": "2026-09-22",
+      "dur": 44,
+      "isSuper": true,
+      "pnlPct": 2.812435521157485
+    },
+    "session": {
+      "date": "2026-11-20",
+      "pillars": 3,
+      "isSuper": false,
+      "pillarsPassed": {
+        "rs": false,
+        "vcr": false,
+        "amfi": true,
+        "tier1": true,
+        "noBear": true
+      },
+      "missingPillars": [
+        "RS (rs3≥80 ∧ rs6≥60)",
+        "VCR (≥1.0)"
+      ],
+      "guardsTripped": [],
+      "inExitCooldown": false,
+      "reentryBlocked": false,
+      "values": {
+        "rs3": 78.25,
+        "rs6": 85.49,
+        "vcr": 0.93,
+        "amfi": 0.089,
+        "gtgd20": 313.93,
+        "bear20": false,
+        "bigUp10p": 0,
+        "priceUp5p": -3.54,
+        "dd30p": -6.03,
+        "dd20p": -4.6,
+        "da5": -6.56
+      }
+    },
+    "persistence": {
+      "needed": 3,
+      "qualifyingOfLast3": 0,
+      "sessions": [
+        {
+          "date": "2026-11-18",
+          "pillars": 4,
+          "blocked": false
+        },
+        {
+          "date": "2026-11-19",
+          "pillars": 4,
+          "blocked": false
+        },
+        {
+          "date": "2026-11-20",
+          "pillars": 3,
+          "blocked": false
+        }
+      ]
+    },
+    "notEliteReasons": []
+  }
+}

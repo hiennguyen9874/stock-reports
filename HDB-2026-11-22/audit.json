@@ -1,0 +1,211 @@
+{
+ "loan_reconciliation": [
+  {
+   "period": "2024Q3",
+   "classified": 398724.46,
+   "custLoans_plus_P": 398724.46,
+   "G2": 14937.95,
+   "bad": 7567.95,
+   "P": 4984.75,
+   "g2_pct": 3.75,
+   "npl_pct": 1.9,
+   "g2_5_pct": 5.64,
+   "npl2_src": 5.64,
+   "llr_calc": 65.87,
+   "llr_src": 65.87,
+   "provExp": 1093.49,
+   "residual": -875.76
+  },
+  {
+   "period": "2024Q4",
+   "classified": 442484.84,
+   "custLoans_plus_P": 442484.84,
+   "G2": 20915.07,
+   "bad": 8556.23,
+   "P": 5878.6,
+   "g2_pct": 4.73,
+   "npl_pct": 1.93,
+   "g2_5_pct": 6.66,
+   "npl2_src": 6.66,
+   "llr_calc": 68.71,
+   "llr_src": 68.71,
+   "provExp": 1831.86,
+   "residual": -938.01
+  },
+  {
+   "period": "2025Q1",
+   "classified": 446106.06,
+   "custLoans_plus_P": 446106.05,
+   "G2": 24051.83,
+   "bad": 10578.4,
+   "P": 5637.79,
+   "g2_pct": 5.39,
+   "npl_pct": 2.37,
+   "g2_5_pct": 7.76,
+   "npl2_src": 7.76,
+   "llr_calc": 53.3,
+   "llr_src": 53.3,
+   "provExp": 1324.8,
+   "residual": -1565.61
+  },
+  {
+   "period": "2025Q2",
+   "classified": 508548.84,
+   "custLoans_plus_P": 508548.85,
+   "G2": 20026.1,
+   "bad": 12924.26,
+   "P": 6096.89,
+   "g2_pct": 3.94,
+   "npl_pct": 2.54,
+   "g2_5_pct": 6.48,
+   "npl2_src": 6.48,
+   "llr_calc": 47.17,
+   "llr_src": 47.17,
+   "provExp": 4141.07,
+   "residual": -3681.97
+  },
+  {
+   "period": "2025Q3",
+   "classified": 488594.9,
+   "custLoans_plus_P": 488594.9,
+   "G2": 22474.86,
+   "bad": 14174.41,
+   "P": 6148.08,
+   "g2_pct": 4.6,
+   "npl_pct": 2.9,
+   "g2_5_pct": 7.5,
+   "npl2_src": 7.5,
+   "llr_calc": 43.37,
+   "llr_src": 43.37,
+   "provExp": 2294.0,
+   "residual": -2242.81
+  },
+  {
+   "period": "2025Q4",
+   "classified": 546370.8,
+   "custLoans_plus_P": 546370.78,
+   "G2": 18792.89,
+   "bad": 13320.3,
+   "P": 7299.45,
+   "g2_pct": 3.44,
+   "npl_pct": 2.44,
+   "g2_5_pct": 5.88,
+   "npl2_src": 5.88,
+   "llr_calc": 54.8,
+   "llr_src": 54.8,
+   "provExp": 1988.53,
+   "residual": -837.16
+  },
+  {
+   "period": "2026Q1",
+   "classified": 601140.43,
+   "custLoans_plus_P": 601140.43,
+   "G2": 15521.55,
+   "bad": 15634.42,
+   "P": 7817.63,
+   "g2_pct": 2.58,
+   "npl_pct": 2.6,
+   "g2_5_pct": 5.18,
+   "npl2_src": 5.18,
+   "llr_calc": 50.0,
+   "llr_src": 50.0,
+   "provExp": 1258.49,
+   "residual": -740.31
+  },
+  {
+   "period": "2026Q2",
+   "classified": 659000.25,
+   "custLoans_plus_P": 659000.25,
+   "G2": 30968.59,
+   "bad": 18392.11,
+   "P": 9197.08,
+   "g2_pct": 4.7,
+   "npl_pct": 2.79,
+   "g2_5_pct": 7.49,
+   "npl2_src": 7.49,
+   "llr_calc": 50.01,
+   "llr_src": 50.01,
+   "provExp": 2569.52,
+   "residual": -1190.07
+  },
+  {
+   "period": "2026Q3",
+   "classified": 719896.42,
+   "custLoans_plus_P": 719896.42,
+   "G2": 27821.46,
+   "bad": 24642.46,
+   "P": 11332.89,
+   "g2_pct": 3.86,
+   "npl_pct": 3.42,
+   "g2_5_pct": 7.29,
+   "npl2_src": 7.29,
+   "llr_calc": 45.99,
+   "llr_src": 45.99,
+   "provExp": 3381.48,
+   "residual": -1245.67
+  }
+ ],
+ "conclusions": {
+  "customerLoans": "sau dự phòng: customerLoans+P = tổng 5 nhóm (9/9 kỳ)",
+  "npl2Pct": "khớp nhóm 2–5 (9/9 kỳ), không phải nhóm 2 riêng",
+  "standardRatioPct": "khớp G1/classified",
+  "llr": "khớp P/(G3+G4+G5)"
+ },
+ "llr_sensitivity_pre_tax": {
+  "to_54.8pct": 2171.0,
+  "to_68.7pct": 5599.0
+ },
+ "share_events": {
+  "2024-12-11": "3.218->3.859 tỷ cp",
+  "2025-12-18": "3.859->5.005 tỷ cp; vốn BCTC 35,101->50,053",
+  "2026-10-09": "5.005->6.507 tỷ cp"
+ },
+ "foreign_block_bil": {
+  "2026-10-02": -961.8,
+  "2026-10-06": -1957.6
+ },
+ "peers_valuation_2026-11-20": {
+  "VPB": {
+   "date": "2026-11-20",
+   "pe": 6.57,
+   "pb": 1.1,
+   "roe": 17.8
+  },
+  "MBB": {
+   "date": "2026-11-20",
+   "pe": 5.65,
+   "pb": 1.18,
+   "roe": 22.4
+  },
+  "TCB": {
+   "date": "2026-11-20",
+   "pe": 7.87,
+   "pb": 1.25,
+   "roe": 15.9
+  },
+  "ACB": {
+   "date": "2026-11-20",
+   "pe": 7.07,
+   "pb": 1.12,
+   "roe": 16.5
+  },
+  "STB": {
+   "date": "2026-11-20",
+   "pe": 87.51,
+   "pb": 2.18,
+   "roe": 2.4
+  },
+  "VIB": {
+   "date": "2026-11-20",
+   "pe": 6.46,
+   "pb": 1.01,
+   "roe": 16.2
+  },
+  "TPB": {
+   "date": "2026-11-20",
+   "pe": 4.71,
+   "pb": 0.83,
+   "roe": 18.4
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "tool": "get_company_tool",
+  "args": {
+    "symbol": "HDB"
+  },
+  "isError": false,
+  "data": {
+    "code": "HDB",
+    "url": "www.hdbank.com.vn",
+    "sector_id": 24,
+    "id": 557,
+    "exchange": "HOSE",
+    "mack": "HDB",
+    "name": "Ngân hàng Thương mại Cổ phần Phát triển Thành phố Hồ Chí Minh",
+    "nameEn": "Ho Chi Minh City Development Joint Stock Commercial Bank",
+    "nameShort": "NHTM CP PHAT TRIEN TPHCM",
+    "address": "",
+    "website": "www.hdbank.com.vn",
+    "firstDate": "2018-01-05 00:00:00",
+    "updatedDate": "2024-03-30 14:58:37",
+    "sector0Name": "Ngân hàng",
+    "sectorId": 24,
+    "isActive": false,
+    "businessModal": "HDB.pdf",
+    "urlYoutube": null,
+    "isRanking": true,
+    "sectorName": "Ngân hàng",
+    "sectorUrlShort": "ngan-hang",
+    "sector": "Ngân hàng",
+    "sectorModal": "sector_24_modal.pdf"
+  }
+}
