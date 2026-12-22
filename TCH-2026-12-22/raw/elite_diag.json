@@ -1,0 +1,85 @@
+{
+  "tool": "get_elite_diagnostic",
+  "args": {
+    "symbol": "TCH"
+  },
+  "isError": false,
+  "data": {
+    "symbol": "TCH",
+    "asOf": "2026-12-21",
+    "isHose": true,
+    "sectorId": 3,
+    "hasData": true,
+    "openEpisode": null,
+    "session": {
+      "date": "2026-12-21",
+      "pillars": 2,
+      "isSuper": false,
+      "pillarsPassed": {
+        "rs": false,
+        "vcr": false,
+        "amfi": false,
+        "tier1": true,
+        "noBear": true
+      },
+      "missingPillars": [
+        "RS (rs3≥80 ∧ rs6≥60)",
+        "VCR (≥1.0)",
+        "AMFI (>0)"
+      ],
+      "guardsTripped": [
+        {
+          "guard": 5,
+          "label": "Drawdown 30 phiên ≤ −9% (đã rớt từ đỉnh)",
+          "detail": "dd_30p=-19.42%"
+        },
+        {
+          "guard": 9,
+          "label": "Đang trong cooldown sau guard-5 (20 phiên)",
+          "detail": "cooldown đang hiệu lực tại phiên này"
+        }
+      ],
+      "inExitCooldown": false,
+      "reentryBlocked": false,
+      "values": {
+        "rs3": 38.24,
+        "rs6": 62.6,
+        "vcr": 0.83,
+        "amfi": -0.222,
+        "gtgd20": 70.05,
+        "bear20": false,
+        "bigUp10p": 0,
+        "priceUp5p": -4.27,
+        "dd30p": -19.42,
+        "dd20p": -15.79,
+        "da5": -3.86
+      }
+    },
+    "persistence": {
+      "needed": 3,
+      "qualifyingOfLast3": 0,
+      "sessions": [
+        {
+          "date": "2026-12-17",
+          "pillars": 2,
+          "blocked": true
+        },
+        {
+          "date": "2026-12-18",
+          "pillars": 2,
+          "blocked": true
+        },
+        {
+          "date": "2026-12-21",
+          "pillars": 2,
+          "blocked": true
+        }
+      ]
+    },
+    "notEliteReasons": [
+      "Chỉ đạt 2/5 trục — điều kiện vào yêu cầu đủ 5/5 (thiếu: RS (rs3≥80 ∧ rs6≥60); VCR (≥1.0); AMFI (>0)).",
+      "Guard-5: Drawdown 30 phiên ≤ −9% (đã rớt từ đỉnh) — dd_30p=-19.42%.",
+      "Guard-9: Đang trong cooldown sau guard-5 (20 phiên) — cooldown đang hiệu lực tại phiên này."
+    ]
+  }
+}

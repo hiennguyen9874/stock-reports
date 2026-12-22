@@ -1,0 +1,494 @@
+{
+  "tool": "get_sector_companies",
+  "args": {
+    "sector": "3"
+  },
+  "isError": false,
+  "data": {
+    "sector": {
+      "id": 3,
+      "name": "Bất động sản",
+      "companyCount": 78
+    },
+    "structure": "nonfinancial",
+    "totalMarketCap": 325805.2,
+    "companies": [
+      {
+        "code": "KSF",
+        "exchange": "HNX",
+        "name": "Công ty Cổ phần Tập đoàn Sunshine",
+        "marketCap": 61095.56
+      },
+      {
+        "code": "NVL",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Tập đoàn Đầu tư Địa ốc No Va",
+        "marketCap": 31110.55
+      },
+      {
+        "code": "VPI",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Phát triển BĐS Văn Phú",
+        "marketCap": 23739.01
+      },
+      {
+        "code": "SSH",
+        "exchange": "UPCOM",
+        "name": "CTCP Phát triển Sunshine Homes",
+        "marketCap": 22500
+      },
+      {
+        "code": "SJS",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần SJ Group",
+        "marketCap": 16765.64
+      },
+      {
+        "code": "KDH",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Đầu tư và Kinh doanh Nhà Khang Điền",
+        "marketCap": 15503.96
+      },
+      {
+        "code": "CRV",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Tập đoàn Bất động sản CRV",
+        "marketCap": 14469.77
+      },
+      {
+        "code": "DXG",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Bluemarq Group",
+        "marketCap": 11679.25
+      },
+      {
+        "code": "TAL",
+        "exchange": "HOSE",
+        "name": "Công ty cổ phần Đầu tư Bất động sản Taseco",
+        "marketCap": 11591.99
+      },
+      {
+        "code": "TCH",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Đầu tư Dịch vụ Tài chính Hoàng Huy",
+        "marketCap": 11237.1
+      },
+      {
+        "code": "PDR",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Phát triển Bất động sản Phát Đạt",
+        "marketCap": 9978.09
+      },
+      {
+        "code": "NLG",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Đầu tư Nam Long",
+        "marketCap": 8731.75
+      },
+      {
+        "code": "RGG",
+        "exchange": "UPCOM",
+        "name": "Cổ phiếu Công ty cổ phần Regal Group",
+        "marketCap": 8580
+      },
+      {
+        "code": "DIG",
+        "exchange": "HOSE",
+        "name": "Tổng Công ty Cổ phần Đầu tư Phát triển Xây dựng",
+        "marketCap": 7099.66
+      },
+      {
+        "code": "HDG",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Tập đoàn Hà Đô",
+        "marketCap": 6429.93
+      },
+      {
+        "code": "CEO",
+        "exchange": "HNX",
+        "name": "Công ty cổ phần Tập đoàn C.E.O",
+        "marketCap": 5957.76
+      },
+      {
+        "code": "VCR",
+        "exchange": "UPCOM",
+        "name": "CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ PHÁT TRIỂN DU LỊCH ITC",
+        "marketCap": 5628
+      },
+      {
+        "code": "IJC",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Phát triển Hạ tầng Kỹ thuật",
+        "marketCap": 4029.32
+      },
+      {
+        "code": "VC3",
+        "exchange": "HNX",
+        "name": "Công ty cổ phần Tập đoàn Nam Mê Kông",
+        "marketCap": 3452.04
+      },
+      {
+        "code": "HHS",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Đầu tư Dịch vụ Hoàng Huy",
+        "marketCap": 3239.89
+      },
+      {
+        "code": "LSG",
+        "exchange": "UPCOM",
+        "name": "CTCP Bat dong san Saigon Vina",
+        "marketCap": 3060
+      },
+      {
+        "code": "QCG",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Quốc Cường Gia Lai",
+        "marketCap": 2671.5
+      },
+      {
+        "code": "SAM",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần SAM Holdings",
+        "marketCap": 2412.49
+      },
+      {
+        "code": "DXS",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Dịch vụ Bất động sản Đất Xanh",
+        "marketCap": 2264.29
+      },
+      {
+        "code": "HDC",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Phát triển nhà Bà Rịa – Vũng Tàu",
+        "marketCap": 2205.24
+      },
+      {
+        "code": "VGV",
+        "exchange": "UPCOM",
+        "name": "Tong Cong ty Tu van Xay dung Viet nam",
+        "marketCap": 2146.47
+      },
+      {
+        "code": "KHG",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Tập đoàn Khải Hoàn Land",
+        "marketCap": 1883.13
+      },
+      {
+        "code": "CRE",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Bất động sản Thế Kỷ",
+        "marketCap": 1845.44
+      },
+      {
+        "code": "NBB",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Đầu tư Năm Bảy Bảy",
+        "marketCap": 1718.13
+      },
+      {
+        "code": "SCR",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Địa ốc Sài Gòn Thương Tín",
+        "marketCap": 1408.05
+      },
+      {
+        "code": "BVL",
+        "exchange": "UPCOM",
+        "name": "CTCP BV Land",
+        "marketCap": 1351.9
+      },
+      {
+        "code": "AGG",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Đầu tư và Phát triển Bất động sản An Gia",
+        "marketCap": 1320.45
+      },
+      {
+        "code": "NTL",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Phát triển Đô thị Từ Liêm",
+        "marketCap": 1317.38
+      },
+      {
+        "code": "CLX",
+        "exchange": "UPCOM",
+        "name": "Công ty cổ phần Xuất nhập khẩu và Đầu tư Chợ Lớn",
+        "marketCap": 1143.12
+      },
+      {
+        "code": "HQC",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Tư vấn – Thương mại – Dịch vụ Địa ốc Hoàng Quân",
+        "marketCap": 1002.56
+      },
+      {
+        "code": "SID",
+        "exchange": "UPCOM",
+        "name": "CTCP Dau tu va Phat trien Sai Gon Co.op",
+        "marketCap": 920
+      },
+      {
+        "code": "FDC",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Ngoại thương và Phát triển Đầu tư Thành phố Hồ Chí Minh",
+        "marketCap": 894.13
+      },
+      {
+        "code": "ITC",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Đầu tư - Kinh doanh Nhà",
+        "marketCap": 839.96
+      },
+      {
+        "code": "HPX",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Đầu tư Hải Phát",
+        "marketCap": 836.46
+      },
+      {
+        "code": "TN1",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần ROX Key Holdings",
+        "marketCap": 819.7
+      },
+      {
+        "code": "TEG",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Trường Thành Energy Group",
+        "marketCap": 689.81
+      },
+      {
+        "code": "SGR",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Tổng Công ty Cổ phần Địa ốc Sài Gòn",
+        "marketCap": 681.7
+      },
+      {
+        "code": "NVT",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Bất động sản Du lịch Ninh Vân Bay",
+        "marketCap": 660.65
+      },
+      {
+        "code": "DLR",
+        "exchange": "UPCOM",
+        "name": "Cổ phiếu CTCP Địa ốc Đà Lạt",
+        "marketCap": 654
+      },
+      {
+        "code": "TLD",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Đầu tư Xây dựng và Phát triển Đô thị Thăng Long",
+        "marketCap": 627.71
+      },
+      {
+        "code": "KOS",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần KOSY",
+        "marketCap": 578.01
+      },
+      {
+        "code": "HLD",
+        "exchange": "HNX",
+        "name": "Công ty cổ phần đầu tư và Phát triển Bất Động sản HUDLAND",
+        "marketCap": 522.5
+      },
+      {
+        "code": "NDN",
+        "exchange": "HNX",
+        "name": "Cổ phiếu công ty Cổ phần Đầu tư Phát triển Nhà Đà Nẵng",
+        "marketCap": 508.77
+      },
+      {
+        "code": "VRC",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Bất động sản và Đầu tư VRC",
+        "marketCap": 492.5
+      },
+      {
+        "code": "L14",
+        "exchange": "HNX",
+        "name": "L14 - Công ty Cổ phần LICOGI 14",
+        "marketCap": 478.32
+      },
+      {
+        "code": "TIG",
+        "exchange": "HNX",
+        "name": "Cổ phiếu CTCP Tập đoàn Đầu tư Thăng Long",
+        "marketCap": 464.65
+      },
+      {
+        "code": "LDG",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Đầu tư LDG",
+        "marketCap": 449.88
+      },
+      {
+        "code": "CSC",
+        "exchange": "HNX",
+        "name": "Công ty Cổ phần Tập đoàn COTANA",
+        "marketCap": 366.64
+      },
+      {
+        "code": "IDJ",
+        "exchange": "HNX",
+        "name": "Công ty Cổ phần Đầu tư IDJ Việt Nam",
+        "marketCap": 364.33
+      },
+      {
+        "code": "NRC",
+        "exchange": "HNX",
+        "name": "Công ty cổ phần Tập đoàn Danh Khôi",
+        "marketCap": 277.79
+      },
+      {
+        "code": "API",
+        "exchange": "HNX",
+        "name": "Cổ phiếu CTCP Đầu tư  Châu á - Thái Bình Dương",
+        "marketCap": 277.48
+      },
+      {
+        "code": "TDH",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Phát triển Nhà Thủ Đức",
+        "marketCap": 264.73
+      },
+      {
+        "code": "HAR",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Đầu tư Thương mại Bất động sản An Dương Thảo Điền",
+        "marketCap": 234.43
+      },
+      {
+        "code": "VPH",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Vạn Phát Hưng",
+        "marketCap": 226.95
+      },
+      {
+        "code": "LGL",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Đầu tư và Phát triển Đô thị Long Giang",
+        "marketCap": 192.08
+      },
+      {
+        "code": "FIR",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Địa ốc First Real",
+        "marketCap": 185.15
+      },
+      {
+        "code": "RCL",
+        "exchange": "HNX",
+        "name": "Cổ phiếu CTCP Địa ốc Chợ Lớn",
+        "marketCap": 162.93
+      },
+      {
+        "code": "CCL",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Đầu tư và Phát triển Đô thị Dầu khí Cửu Long",
+        "marketCap": 157.95
+      },
+      {
+        "code": "AAV",
+        "exchange": "UPCOM",
+        "name": "Cổ phiếu Công ty cổ phần AAV Group",
+        "marketCap": 151.77
+      },
+      {
+        "code": "DRH",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần DRH Holdings",
+        "marketCap": 132.37
+      },
+      {
+        "code": "LEC",
+        "exchange": "UPCOM",
+        "name": "Cong ty co phan Bat dong san dien luc Mien Trung",
+        "marketCap": 130.5
+      },
+      {
+        "code": "PTL",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Victory Group",
+        "marketCap": 124
+      },
+      {
+        "code": "D11",
+        "exchange": "HNX",
+        "name": "Cổ phiếu Công ty Cổ phần Địa ốc 11",
+        "marketCap": 123.85
+      },
+      {
+        "code": "BIG",
+        "exchange": "UPCOM",
+        "name": "Công ty cổ phần Đầu tư Big Group Holdings",
+        "marketCap": 116.22
+      },
+      {
+        "code": "PVL",
+        "exchange": "UPCOM",
+        "name": "Công ty cổ phần Đầu tư Nhà đất Việt",
+        "marketCap": 105
+      },
+      {
+        "code": "VHD",
+        "exchange": "UPCOM",
+        "name": "Công ty cổ phần Đầu tư Phát triển nhà và Đô thị VINAHUD",
+        "marketCap": 102.6
+      },
+      {
+        "code": "HD6",
+        "exchange": "UPCOM",
+        "name": "CTCP Đầu tư và Phát triển Nhà số 6 Hà Nội",
+        "marketCap": 98.28
+      },
+      {
+        "code": "DTA",
+        "exchange": "HOSE",
+        "name": "Công ty Cổ phần Đệ Tam",
+        "marketCap": 69.83
+      },
+      {
+        "code": "PV2",
+        "exchange": "HNX",
+        "name": "Công ty cổ phần GENEA CAPITAL",
+        "marketCap": 66.36
+      },
+      {
+        "code": "PFL",
+        "exchange": "UPCOM",
+        "name": "Công ty cổ phần Dầu khí Đông Đô",
+        "marketCap": 65
+      },
+      {
+        "code": "EIN",
+        "exchange": "UPCOM",
+        "name": "CTCP Dau tu - Thuong mai - Dich vu Dien luc",
+        "marketCap": 63.57
+      },
+      {
+        "code": "PVR",
+        "exchange": "UPCOM",
+        "name": "Công ty cổ phần Đầu tư PVR Hà Nội",
+        "marketCap": 46.72
+      },
+      {
+        "code": "PXA",
+        "exchange": "UPCOM",
+        "name": "Cổ phiếu CTCP Đầu tư và Thương mại Dầu khí Nghệ An",
+        "marketCap": 10.5
+      }
+    ],
+    "notes": [
+      "Danh sách ĐẦY ĐỦ 78 công ty đang niêm yết của ngành 'Bất động sản' — đúng rổ mà get_sector_fa cộng gộp để ra số liệu ngành.",
+      "Mọi chart của ngành đều dùng chung rổ này; không có danh sách riêng theo từng chỉ tiêu (tồn kho, nợ vay, LNST công ty mẹ, biên lợi nhuận gộp, tổng tài sản…).",
+      "marketCap = vốn hóa HIỆN TẠI, đơn vị tỷ đồng, sắp xếp giảm dần.",
+      "Tất cả các mã đều có số liệu vốn hóa.",
+      "Một mã có thể chưa có báo cáo tài chính ở một kỳ cụ thể — khi đó mã đó đóng góp 0 vào kỳ ấy nhưng vẫn thuộc rổ ngành.",
+      "Tiêu chí vào rổ: công ty ĐANG NIÊM YẾT, được SSTOCK xếp hạng, mã 3 ký tự — nên rổ có thể khác danh sách mã của sàn."
+    ]
+  }
+}

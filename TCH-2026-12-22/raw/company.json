@@ -1,0 +1,32 @@
+{
+  "tool": "get_company_tool",
+  "args": {
+    "symbol": "TCH"
+  },
+  "isError": false,
+  "data": {
+    "code": "TCH",
+    "url": "http://www.hoanghuy.vn",
+    "sector_id": 3,
+    "id": 1338,
+    "exchange": "HOSE",
+    "mack": "TCH",
+    "name": "Công ty Cổ phần Đầu tư Dịch vụ Tài chính Hoàng Huy",
+    "nameEn": "Hoang Huy Investment Financial Services JSC",
+    "nameShort": "CTCP DTDV TC HOANG HUY",
+    "address": "",
+    "website": "http://www.hoanghuy.vn",
+    "firstDate": "2016-10-05 00:00:00",
+    "updatedDate": "2024-03-30 14:58:37",
+    "sector0Name": "Bất động sản",
+    "sectorId": 3,
+    "isActive": false,
+    "businessModal": "TCH.pdf",
+    "urlYoutube": null,
+    "isRanking": true,
+    "sectorName": "Bất động sản",
+    "sectorUrlShort": "bds-thuong-mai",
+    "sector": "Bất động sản",
+    "sectorModal": "sector_3_modal.pdf"
+  }
+}

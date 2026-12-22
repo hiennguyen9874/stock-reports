@@ -1,0 +1,53 @@
+{
+ "symbol": "TCH",
+ "unit": "bil",
+ "scope": "consolidated",
+ "basis": "Hợp nhất, lũy kế từ đầu niên độ 01/04; netProfit = LNST hợp nhất",
+ "periods": {
+  "2026Q3": {
+   "operating": -3086.922,
+   "investing": 2155.456,
+   "financing": 0.0,
+   "netProfit": 914.209,
+   "capex": 40.109,
+   "source": "evidence/bn26.pdf tr.9-10 (lũy kế niên độ 01/04-30/09/2026, soát xét)",
+   "publishedDate": "2026-11-27"
+  },
+  "2026Q1": {
+   "operating": 2029.98,
+   "investing": -3262.623,
+   "financing": 1655.741,
+   "netProfit": 259.196,
+   "capex": 210.638,
+   "source": "evidence/fy25.pdf tr.9-10 (cả niên độ 2025: 01/04/2025-31/03/2026, kiểm toán)",
+   "publishedDate": "2026-06-25"
+  },
+  "2025Q3": {
+   "operating": 1559.159,
+   "investing": -2513.868,
+   "financing": 2246.564,
+   "netProfit": 112.572,
+   "capex": 7.661,
+   "source": "evidence/bn26.pdf tr.9-10, cột kỳ trước (01/04-30/09/2025)",
+   "publishedDate": "2026-11-27"
+  },
+  "2025Q1": {
+   "operating": 1467.692,
+   "investing": -872.549,
+   "financing": 187.58,
+   "netProfit": 1121.498,
+   "capex": 26.581,
+   "source": "evidence/fy25.pdf tr.9-10, cột năm trước (01/04/2024-31/03/2025)",
+   "publishedDate": "2026-06-25"
+  },
+  "2024Q3": {
+   "operating": 1166.806,
+   "investing": -1271.642,
+   "financing": -34.192,
+   "netProfit": 487.247,
+   "capex": 11.352,
+   "source": "evidence/bn25.pdf tr.9-10, cột kỳ trước (01/04-30/09/2024)",
+   "publishedDate": "2025-11-28"
+  }
+ }
+}
