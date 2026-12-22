@@ -133,7 +133,7 @@ Các mức điều chỉnh nhỏ ngày 29/05/2024 và 05/06/2025 (~500 đ/cp) ph
 | 60 phiên | -328 | -53 | -348 |
 | 250 phiên | -1.407 | — | -2.080 |
 
-*\*Tổng của các phiên có số liệu; nguồn thiếu lần lượt 1/1/3/4 phiên nên bảng tự động để trống. Riêng phiên thiếu 18/12 có giá trị bán 12,6 tỷ và không có số mua.*
+*\*Tổng của các phiên có số liệu; nguồn thiếu lần lượt 1/1/3/4 phiên, GTGD các phiên này không đủ để đổi dấu tổng. Riêng phiên thiếu 18/12 có giá trị bán 12,6 tỷ và không có số mua.*
 
 - **Vào rổ MSCI nhưng vẫn bị bán:** NLG được thêm vào MSCI Frontier Markets, hiệu lực sau phiên 30/11. Từ 26/11 đến 21/12, khối ngoại vẫn bán ròng khoảng 228 tỷ, so với TB20 chỉ 37 tỷ/phiên. Tin tốt không hấp thụ được lực bán là dấu hiệu yếu.
 - **Tự doanh không phải lực đỡ:** mua ~75 tỷ ngày 12–13/11 đúng đỉnh nhịp hồi, bán 77 tỷ ngày 17/11.
@@ -165,14 +165,14 @@ Các mức điều chỉnh nhỏ ngày 29/05/2024 và 05/06/2025 (~500 đ/cp) ph
 | Xu hướng giá | -2 | 3/3 tiêu chí; dưới MA50, MA200, MA50 dốc xuống |
 | Động lượng | -2 | 3/3; RSI 22,6; MACD âm; kém VNINDEX 12,5pp trong 3 tháng |
 | Sức mạnh tương đối | -2 | 3/3; RRG lagging, RS6 15 |
-| Dòng tiền | -2 | 4/5; khối ngoại không chấm vì thiếu 1 phiên |
+| Dòng tiền | -2 | 5/5; AMFI, khối ngoại và chủ động 20 phiên đều âm |
 | Tăng trưởng | -2 | 2/2; LNST và doanh thu TTM đều giảm |
 | Chất lượng | -1 | 3/3; ROE 4,6% (-1), tiền ròng (+1), CFO âm (-1) |
 | Định giá | 0 | 3/3; P/B percentile 0% (+1), P/E cao hơn ngành (-1) |
 | Bối cảnh | -2 | 3/3; ngành lagging, tâm lý trung hạn 14 |
 | **Tổng** | **-13/±16** | **Tiêu cực** |
 
-**Không điều chỉnh điểm.** Nếu chấm khối ngoại là -1, nhóm Dòng tiền vẫn ở mức sàn -2. Dùng tiền ròng theo BCTC (977 tỷ) hoặc CFO theo BCTC (~-998 tỷ) cũng không đổi dấu tiêu chí nào.
+**Không điều chỉnh điểm.** Dùng tiền ròng theo BCTC (977 tỷ) hoặc CFO theo BCTC (~-998 tỷ) cũng không đổi dấu tiêu chí nào.
 
 ## 9. Rủi ro & catalyst
 

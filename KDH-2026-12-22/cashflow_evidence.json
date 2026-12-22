@@ -1,0 +1,35 @@
+{
+ "symbol": "KDH",
+ "unit": "bil",
+ "scope": "consolidated",
+ "basis": "BCTC hợp nhất KDH; LNST là LNST hợp nhất TNDN (gồm CĐ không kiểm soát) cùng phạm vi CFO; capex = mã 21 chi mua sắm, xây dựng TSCĐ và tài sản dài hạn khác. FY2025 kiểm toán PwC, 9T2026 chưa soát xét.",
+ "periods": {
+  "2025Q3": {
+   "source": "https://www.khangdien.com.vn/wp-content/uploads/2026/10/20261030-kdh-bctc-hop-nhat-q32026-giai-trinh-sign.pdf , BCTC tr. 5-6 (cột năm trước)",
+   "publishedDate": "2026-10-30",
+   "operating": -3294.594,
+   "investing": -349.674,
+   "financing": 2926.885,
+   "netProfit": 840.848,
+   "capex": 350.293
+  },
+  "2025Q4": {
+   "source": "https://www.khangdien.com.vn/wp-content/uploads/2026/04/20260407-kdh-ar2025-vn.pdf , tr. 133-135 (BCTC kiểm toán PwC ký 26/3/2026)",
+   "publishedDate": "2026-04-07",
+   "operating": -2024.212,
+   "investing": -1722.557,
+   "financing": 3195.435,
+   "netProfit": 1626.638,
+   "capex": 683.397
+  },
+  "2026Q3": {
+   "source": "https://www.khangdien.com.vn/wp-content/uploads/2026/10/20261030-kdh-bctc-hop-nhat-q32026-giai-trinh-sign.pdf , BCTC tr. 5-6",
+   "publishedDate": "2026-10-30",
+   "operating": 470.234,
+   "investing": -2120.234,
+   "financing": 5304.777,
+   "netProfit": 1267.675,
+   "capex": 144.167
+  }
+ }
+}

@@ -109,6 +109,11 @@
   "vnindex_ret_ytd": -9.293,
   "high_52w": 31.612,
   "low_52w": 18.0,
+  "low_all": 18.0,
+  "low_all_date": "2026-12-21",
+  "history_from": "2023-12-25",
+  "session_low": 17.5,
+  "session_high": 18.6,
   "from_high_pct": -43.06,
   "from_low_pct": 0.0,
   "ma20": 20.408,
@@ -145,9 +150,33 @@
  },
  "flows": {
   "foreign_net_5_bil": null,
+  "foreign_partial_5": {
+   "sum": -58.105,
+   "missing": 1,
+   "bound": 33.866,
+   "signCertain": true
+  },
   "foreign_net_20_bil": null,
+  "foreign_partial_20": {
+   "sum": -233.598,
+   "missing": 1,
+   "bound": 33.866,
+   "signCertain": true
+  },
   "foreign_net_60_bil": null,
+  "foreign_partial_60": {
+   "sum": -327.534,
+   "missing": 3,
+   "bound": 70.812,
+   "signCertain": true
+  },
   "foreign_net_250_bil": null,
+  "foreign_partial_250": {
+   "sum": -1406.855,
+   "missing": 4,
+   "bound": 90.443,
+   "signCertain": true
+  },
   "foreign_streak_days": -1,
   "proprietary_net_5_bil": -0.008,
   "proprietary_net_20_bil": -50.451,
@@ -916,6 +945,8 @@
   "derived": {
    "netDebt": -2007.1,
    "netDebtToEquityPct": -15.803,
+   "netDebtCashOnly": 1216.38,
+   "netDebtCashOnlyToEquityPct": 9.577,
    "equityApprox": 12700.86,
    "ocfTTM": -1079.12,
    "priorOcfTTM": 1699.5,
@@ -961,13 +992,25 @@
     "yoyPct": -63.741
    }
   },
+  "one_offs": [
+   {
+    "period": "2025Q4",
+    "series": "financialProfit",
+    "label": "Lãi tài chính ròng",
+    "value": 213.7,
+    "median": -19.28,
+    "excess": 232.98,
+    "shareOfEbtTTMPct": 26.572
+   }
+  ],
   "bs_events": [
    "2021 (năm): Đầu tư TC -2,456 ↔ Tiền +2,813 tỷ (biến động đồng thời, chưa xác nhận luồng chuyển)",
    "2025Q4: Hàng tồn kho -9,174 ↔ Tiền +4,295 + Đầu tư TC +3,210 tỷ (nhiều khoản biến động đồng thời, chưa xác nhận luồng chuyển)",
    "2025Q4: Vốn điều lệ 3,851 → 4,851 tỷ (+26.0%); LNST quý 348, Δquỹ&LNGPP +1,846 → chưa khớp chuyển từ LNGPP; cần thuyết minh vốn (cần tin DN); khớp sự kiện quyền 2025-10-17 hệ số 1.091 → giả thuyết quyền mua ~26% giá mô hình ~25.1 nghìn đ/cp (LCTT tài chính quý +2,286 tỷ) — chỉ là mô hình TERP, cần công bố để phân biệt quyền mua và ESOP",
+   "2025Q4: giả thuyết ngừng hợp nhất công ty con (CĐ thiểu số -2,389, tồn kho -9,174, đầu tư TC +3,210 tỷ); xác nhận ở thuyết minh thay đổi sở hữu. Nếu đúng, YoY và số ngày tồn kho của 4 quý kể từ mốc này khác phạm vi hợp nhất",
    "2025Q4: lợi ích CĐ thiểu số 4,551→2,162 tỷ — đối chiếu kết quả, vốn và thay đổi sở hữu tại công ty con; cần thuyết minh",
    "2026Q3: lợi ích CĐ thiểu số 2,046→2,794 tỷ — đối chiếu kết quả, vốn và thay đổi sở hữu tại công ty con; cần thuyết minh",
-   "2026Q3: cashBank 7,059 vs tiền cuối kỳ LCTT 3,836 tỷ → chênh ~3,223 tỷ, có thể gồm tiền gửi có kỳ hạn/đầu tư ngắn hạn; đối chiếu thuyết minh; Δ(TSCĐ+XDCB) 4Q -24 tỷ; LCTT đầu tư 4Q -760.93 tỷ (SSTOCK quý); đối chiếu phạm vi và capex thực tế"
+   "2026Q3: cashBank 7,059 vs tiền cuối kỳ LCTT 3,836 tỷ → chênh ~3,223 tỷ, có thể gồm tiền gửi có kỳ hạn, đầu tư ngắn hạn và khoản cho vay; đối chiếu thuyết minh; Δ(TSCĐ+XDCB) 4Q -24 tỷ; LCTT đầu tư 4Q -760.93 tỷ (SSTOCK quý); đối chiếu phạm vi và capex thực tế"
   ],
   "cashReconciliation": {
    "checks": [
@@ -1327,7 +1370,10 @@
    "amfi": 0.6,
    "gtgdAvg20_bil": 4.938,
    "changePct": -0.876,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "NVL",
@@ -1340,7 +1386,10 @@
    "amfi": -0.047,
    "gtgdAvg20_bil": 96.524,
    "changePct": -2.903,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "VPI",
@@ -1353,7 +1402,10 @@
    "amfi": 0.212,
    "gtgdAvg20_bil": 122.696,
    "changePct": 2.167,
-   "inElite": true
+   "inElite": true,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "SJS",
@@ -1366,7 +1418,10 @@
    "amfi": 0.245,
    "gtgdAvg20_bil": 2.313,
    "changePct": -1.242,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "KDH",
@@ -1379,7 +1434,10 @@
    "amfi": -0.23,
    "gtgdAvg20_bil": 91.704,
    "changePct": -4.231,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "DXG",
@@ -1392,7 +1450,10 @@
    "amfi": -0.262,
    "gtgdAvg20_bil": 60.167,
    "changePct": -4.162,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "TAL",
@@ -1405,7 +1466,10 @@
    "amfi": 0.384,
    "gtgdAvg20_bil": 7.333,
    "changePct": -2.128,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "TCH",
@@ -1418,7 +1482,10 @@
    "amfi": -0.222,
    "gtgdAvg20_bil": 70.053,
    "changePct": -5.085,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "PDR",
@@ -1431,7 +1498,10 @@
    "amfi": -0.169,
    "gtgdAvg20_bil": 56.529,
    "changePct": -1.961,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "NLG",
@@ -1444,7 +1514,10 @@
    "amfi": -0.326,
    "gtgdAvg20_bil": 37.312,
    "changePct": -3.226,
-   "inElite": false
+   "inElite": false,
+   "pe": 18.346,
+   "pb": 0.689,
+   "roe": 4.594
   },
   {
    "symbol": "DIG",
@@ -1457,7 +1530,10 @@
    "amfi": -0.238,
    "gtgdAvg20_bil": 46.927,
    "changePct": -5.506,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "HDG",
@@ -1470,7 +1546,10 @@
    "amfi": -0.05,
    "gtgdAvg20_bil": 32.653,
    "changePct": -0.94,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "CEO",
@@ -1483,7 +1562,10 @@
    "amfi": -0.203,
    "gtgdAvg20_bil": 57.423,
    "changePct": -2.913,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "IJC",
@@ -1496,7 +1578,10 @@
    "amfi": -0.038,
    "gtgdAvg20_bil": 3.714,
    "changePct": -2.736,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "VC3",
@@ -1509,7 +1594,10 @@
    "amfi": 0.095,
    "gtgdAvg20_bil": 26.054,
    "changePct": 0.87,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "HHS",
@@ -1522,7 +1610,10 @@
    "amfi": -0.335,
    "gtgdAvg20_bil": 8.468,
    "changePct": -6.832,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "DXS",
@@ -1535,7 +1626,10 @@
    "amfi": -0.092,
    "gtgdAvg20_bil": 5.54,
    "changePct": -6.459,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "HDC",
@@ -1548,7 +1642,10 @@
    "amfi": -0.192,
    "gtgdAvg20_bil": 24.625,
    "changePct": -5.882,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "KHG",
@@ -1561,7 +1658,10 @@
    "amfi": 0.133,
    "gtgdAvg20_bil": 13.839,
    "changePct": -0.238,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "CRE",
@@ -1574,7 +1674,10 @@
    "amfi": 0.613,
    "gtgdAvg20_bil": 1.489,
    "changePct": -0.251,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "SCR",
@@ -1587,7 +1690,10 @@
    "amfi": -0.181,
    "gtgdAvg20_bil": 2.806,
    "changePct": -4.386,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "AGG",
@@ -1600,7 +1706,10 @@
    "amfi": -0.219,
    "gtgdAvg20_bil": 1.806,
    "changePct": -2.933,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "NTL",
@@ -1613,7 +1722,10 @@
    "amfi": -0.069,
    "gtgdAvg20_bil": 2.601,
    "changePct": -6.494,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "HQC",
@@ -1626,7 +1738,10 @@
    "amfi": -0.119,
    "gtgdAvg20_bil": 3.095,
    "changePct": -4.192,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "HPX",
@@ -1639,7 +1754,10 @@
    "amfi": 0.019,
    "gtgdAvg20_bil": 1.703,
    "changePct": -4.844,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "TLD",
@@ -1652,7 +1770,10 @@
    "amfi": 0.434,
    "gtgdAvg20_bil": 3.569,
    "changePct": -2.038,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "KOS",
@@ -1665,7 +1786,10 @@
    "amfi": -0.253,
    "gtgdAvg20_bil": 8.887,
    "changePct": -6.969,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "L14",
@@ -1678,7 +1802,10 @@
    "amfi": -0.103,
    "gtgdAvg20_bil": 3.732,
    "changePct": -9.884,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "TIG",
@@ -1691,7 +1818,10 @@
    "amfi": 0.212,
    "gtgdAvg20_bil": 7.143,
    "changePct": -7.692,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "LDG",
@@ -1704,7 +1834,10 @@
    "amfi": -0.072,
    "gtgdAvg20_bil": 1.431,
    "changePct": -4.865,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "NRC",
@@ -1717,7 +1850,10 @@
    "amfi": -0.063,
    "gtgdAvg20_bil": 1.998,
    "changePct": 3.448,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   },
   {
    "symbol": "AAV",
@@ -1730,7 +1866,10 @@
    "amfi": 0.733,
    "gtgdAvg20_bil": 2.784,
    "changePct": 0,
-   "inElite": false
+   "inElite": false,
+   "pe": null,
+   "pb": null,
+   "roe": null
   }
  ],
  "market": {
@@ -1925,10 +2064,10 @@
      },
      {
       "check": "Khối ngoại ròng 20 phiên (tỷ)",
-      "value": null,
-      "pt": 0,
+      "value": -233.6,
+      "pt": -1,
       "rule": "+1 mua ròng / -1 bán ròng",
-      "available": false
+      "available": true
      },
      {
       "check": "Mua-bán chủ động 20 phiên (tỷ)",
@@ -2070,7 +2209,7 @@
     "total": 3
    },
    "Dòng tiền": {
-    "available": 4,
+    "available": 5,
     "total": 5
    },
    "Tăng trưởng": {
