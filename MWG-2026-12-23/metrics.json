@@ -1,0 +1,1870 @@
+{
+ "meta": {
+  "symbol": "MWG",
+  "name": "Công ty Cổ phần Đầu tư Thế Giới Di Động",
+  "exchange": "HOSE",
+  "sectorId": 1,
+  "sectorName": "Bán lẻ",
+  "structure": "nonfinancial",
+  "fetchedAt": "2026-12-23T04:55:27.572120+00:00",
+  "packageNotes": {
+   "fa_q": "Dữ liệu giới hạn 17 quý gần nhất theo gói của bạn.",
+   "fa_y": "Dữ liệu giới hạn từ 2018 theo gói của bạn.",
+   "price": "Dữ liệu giới hạn từ 2023-12-24 theo gói của bạn.",
+   "vnindex": "Dữ liệu giới hạn từ 2023-12-24 theo gói của bạn.",
+   "market_val": "Dữ liệu giới hạn từ 2016-12-25 theo gói của bạn."
+  },
+  "failedJobs": {},
+  "asOf": "2026-12-22"
+ },
+ "price": {
+  "date": "2026-12-22",
+  "close": 68.0,
+  "changePct": 1.04,
+  "marketCapBil": 100347.198,
+  "benchmarkWindows": {
+   "1w": {
+    "from": "2026-12-15",
+    "to": "2026-12-22",
+    "points": 6
+   },
+   "1m": {
+    "from": "2026-11-20",
+    "to": "2026-12-22",
+    "points": 22
+   },
+   "3m": {
+    "from": "2026-09-23",
+    "to": "2026-12-22",
+    "points": 64
+   },
+   "6m": {
+    "from": "2026-06-23",
+    "to": "2026-12-22",
+    "points": 127
+   },
+   "1y": {
+    "from": "2025-12-15",
+    "to": "2026-12-22",
+    "points": 253
+   },
+   "ytd": {
+    "from": "2025-12-31",
+    "to": "2026-12-22"
+   }
+  },
+  "ret_1w": -3.409,
+  "vnindex_ret_1w": -2.386,
+  "rel_1w": -1.023,
+  "ret_1m": -5.16,
+  "vnindex_ret_1m": -4.098,
+  "rel_1m": -1.063,
+  "ret_3m": -5.865,
+  "vnindex_ret_3m": -10.105,
+  "rel_3m": 4.24,
+  "ret_6m": -7.921,
+  "vnindex_ret_6m": -13.346,
+  "rel_6m": 5.425,
+  "ret_1y": -9.936,
+  "vnindex_ret_1y": -1.605,
+  "rel_1y": -8.331,
+  "corporate_actions": [
+   {
+    "date": "2024-06-28",
+    "factor": 1.008,
+    "prev_close": 63.4,
+    "close": 62.4,
+    "kind": "gợi ý cổ tức tiền ~500 đ/cp"
+   },
+   {
+    "date": "2025-07-24",
+    "factor": 1.014,
+    "prev_close": 70.5,
+    "close": 69.5,
+    "kind": "gợi ý cổ tức tiền ~1,000 đ/cp"
+   },
+   {
+    "date": "2026-07-29",
+    "factor": 1.016,
+    "prev_close": 65.2,
+    "close": 66.5,
+    "kind": "gợi ý cổ tức tiền ~1,000 đ/cp"
+   },
+   {
+    "date": "2026-10-07",
+    "factor": 1.013,
+    "prev_close": 76.0,
+    "close": 76.9,
+    "kind": "gợi ý cổ tức tiền ~1,000 đ/cp"
+   }
+  ],
+  "ret_ytd": -20.837,
+  "vnindex_ret_ytd": -9.241,
+  "high_52w": 91.049,
+  "low_52w": 61.509,
+  "low_all": 39.82,
+  "low_all_date": "2024-01-12",
+  "history_from": "2023-12-25",
+  "session_low": 65.5,
+  "session_high": 68.2,
+  "from_high_pct": -25.315,
+  "from_low_pct": 10.553,
+  "ma20": 69.185,
+  "above_ma20": false,
+  "ma50": 71.954,
+  "above_ma50": false,
+  "ma100": 72.057,
+  "above_ma100": false,
+  "ma200": 74.58,
+  "above_ma200": false,
+  "ma50_slope_20d_pct": -1.916,
+  "rsi14": 40.386,
+  "macd": -0.832,
+  "macd_signal": -0.805,
+  "macd_hist": -0.027,
+  "macd_hist_prev": 0.024,
+  "atr14_pct": 2.384,
+  "vol_annual_pct": 33.083,
+  "max_drawdown_1y_pct": -32.444,
+  "avg_value_20_bil": 265.019,
+  "avg_value_60_bil": 301.832,
+  "value_ratio_20_60": 0.878,
+  "matched_value_bil": 267.274,
+  "matched_obs_20": 20,
+  "avg_matched_20_bil": 176.081,
+  "matched_vs_avg_20": 1.518,
+  "putthrough_share_60_pct": 36.254,
+  "putthrough_max_60": {
+   "date": "2026-10-13",
+   "bil": 642.053
+  },
+  "beta_1y": 1.133,
+  "corr_1y": 0.663
+ },
+ "flows": {
+  "foreign_net_5_bil": -7.706,
+  "foreign_net_20_bil": -5.123,
+  "foreign_net_60_bil": -7.132,
+  "foreign_net_250_bil": null,
+  "foreign_partial_250": {
+   "sum": 3141.814,
+   "missing": 2,
+   "bound": 414.553,
+   "signCertain": true
+  },
+  "foreign_streak_days": -5,
+  "proprietary_net_5_bil": -94.865,
+  "proprietary_net_20_bil": 129.121,
+  "proprietary_net_60_bil": 208.84,
+  "active_net_5_bil": -120.415,
+  "active_ratio_5": -0.159,
+  "active_net_20_bil": -364.26,
+  "active_ratio_20": -0.113,
+  "active_net_60_bil": -997.209,
+  "active_ratio_60": -0.096,
+  "active_net_250_bil": -9355.39,
+  "active_ratio_250": -0.103
+ },
+ "rs": {
+  "rs3": 33.267,
+  "rs6": 47.8,
+  "rs3D5": -5.592,
+  "rs6D5": -0.333,
+  "quadrant": "lagging",
+  "vcr": 0.915,
+  "bubbleClass": "tram_lang",
+  "amfi": -0.103,
+  "amfiClass": "phe_ban_chiem_uu",
+  "bear20Active": false,
+  "bull10Active": false,
+  "lastBearDate": "2025-11-18",
+  "lastBullDate": "2026-06-23",
+  "gtgdTier": 1,
+  "inElite": false,
+  "entryStreak": 0,
+  "netForeign20": -5.123,
+  "gtgdAvg20_bil": 176.081,
+  "asOf": "2026-12-22",
+  "power_rs6": {
+   "now": 47.8,
+   "5d": 48.133,
+   "20d": 50.533,
+   "60d": 46.414,
+   "max_1y": 89.825,
+   "min_1y": 14.115,
+   "sector_now": 51.22,
+   "sector_20d": 29.268
+  },
+  "power_rs3": {
+   "now": 33.267,
+   "5d": 38.859,
+   "20d": 46.521,
+   "60d": 51.521,
+   "max_1y": 87.566,
+   "min_1y": 12.986,
+   "sector_now": 56.098,
+   "sector_20d": 41.463
+  },
+  "rank_in_sector_rs3": 3,
+  "n_peers_tracked": 5
+ },
+ "elite": {
+  "asOf": "2026-12-22",
+  "openEpisode": null,
+  "pillars": 2,
+  "pillarsPassed": {
+   "rs": false,
+   "vcr": false,
+   "amfi": false,
+   "tier1": true,
+   "noBear": true
+  },
+  "missingPillars": [
+   "RS (rs3≥80 ∧ rs6≥60)",
+   "VCR (≥1.0)",
+   "AMFI (>0)"
+  ],
+  "guardsTripped": [
+   {
+    "guard": 9,
+    "label": "Đang trong cooldown sau guard-5 (20 phiên)",
+    "detail": "cooldown đang hiệu lực tại phiên này"
+   }
+  ],
+  "inExitCooldown": false,
+  "values": {
+   "rs3": 33.27,
+   "rs6": 47.8,
+   "vcr": 0.92,
+   "amfi": -0.103,
+   "gtgd20": 176.08,
+   "bear20": false,
+   "bigUp10p": 0,
+   "priceUp5p": -3.41,
+   "dd30p": -8.11,
+   "dd20p": -3.95,
+   "da5": -5.93
+  },
+  "persistence": 0,
+  "notEliteReasons": [
+   "Chỉ đạt 2/5 trục — điều kiện vào yêu cầu đủ 5/5 (thiếu: RS (rs3≥80 ∧ rs6≥60); VCR (≥1.0); AMFI (>0)).",
+   "Guard-9: Đang trong cooldown sau guard-5 (20 phiên) — cooldown đang hiệu lực tại phiên này."
+  ],
+  "history": {
+   "episodes": 8,
+   "win_rate_pct": 25.0,
+   "avg_pl_pct": -3.87,
+   "list": [
+    {
+     "edate": "2025-09-19",
+     "xdate": "2025-11-11",
+     "dur": 38,
+     "pl": -0.763,
+     "reason": "momentum_collapse"
+    },
+    {
+     "edate": "2025-07-22",
+     "xdate": "2025-07-31",
+     "dur": 8,
+     "pl": -5.91,
+     "reason": "momentum_collapse"
+    },
+    {
+     "edate": "2024-04-11",
+     "xdate": "2024-07-15",
+     "dur": 64,
+     "pl": 23.922,
+     "reason": "bear_div"
+    },
+    {
+     "edate": "2024-02-07",
+     "xdate": "2024-02-26",
+     "dur": 9,
+     "pl": -4.828,
+     "reason": "momentum_collapse"
+    },
+    {
+     "edate": "2023-07-14",
+     "xdate": "2023-10-04",
+     "dur": 57,
+     "pl": 0.449,
+     "reason": "momentum_collapse"
+    },
+    {
+     "edate": "2022-09-14",
+     "xdate": "2022-09-29",
+     "dur": 12,
+     "pl": -13.161,
+     "reason": "momentum_collapse"
+    },
+    {
+     "edate": "2022-04-07",
+     "xdate": "2022-05-13",
+     "dur": 24,
+     "pl": -19.29,
+     "reason": "momentum_collapse"
+    },
+    {
+     "edate": "2021-07-12",
+     "xdate": "2021-07-19",
+     "dur": 6,
+     "pl": -11.382,
+     "reason": "trail_10"
+    }
+   ]
+  },
+  "sector_open": []
+ },
+ "fa": {
+  "latest_period": "2026Q3",
+  "periods": [
+   "2022Q3",
+   "2022Q4",
+   "2023Q1",
+   "2023Q2",
+   "2023Q3",
+   "2023Q4",
+   "2024Q1",
+   "2024Q2",
+   "2024Q3",
+   "2024Q4",
+   "2025Q1",
+   "2025Q2",
+   "2025Q3",
+   "2025Q4",
+   "2026Q1",
+   "2026Q2",
+   "2026Q3"
+  ],
+  "kpi": [
+   {
+    "label": "Doanh thu thuần (Q)",
+    "series": "netRevenue",
+    "kind": "bil",
+    "better": "up",
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 52613.58,
+    "qoq": 7.922,
+    "yoy": 32.021,
+    "last8": [
+     34573.92,
+     36134.96,
+     37619.97,
+     39852.51,
+     42320.71,
+     46461.95,
+     48751.28,
+     52613.58
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "LNST cty mẹ (Q)",
+    "series": "netProfitParent",
+    "kind": "bil",
+    "better": "up",
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 3094.27,
+    "qoq": -6.307,
+    "yoy": 74.729,
+    "last8": [
+     847.0,
+     1545.94,
+     1648.15,
+     1770.9,
+     2068.75,
+     2714.43,
+     3302.55,
+     3094.27
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "Doanh thu TTM",
+    "series": "netRevenueTTM",
+    "kind": "bil",
+    "better": "up",
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 190147.53,
+    "qoq": 7.194,
+    "yoy": 28.321,
+    "last8": [
+     134341.15,
+     138989.62,
+     142475.52,
+     148181.36,
+     155928.15,
+     166255.14,
+     177386.45,
+     190147.53
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "LNST TTM",
+    "series": "netProfitParentTTM",
+    "kind": "bil",
+    "better": "up",
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 11179.99,
+    "qoq": 13.426,
+    "yoy": 92.361,
+    "last8": [
+     3721.87,
+     4365.37,
+     4841.24,
+     5811.99,
+     7033.73,
+     8202.22,
+     9856.63,
+     11179.99
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "Biên gộp (Q)",
+    "series": "grossMarginPct",
+    "kind": "pct",
+    "better": "up",
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 21.71,
+    "qoq": -0.46,
+    "yoy": 2.95,
+    "last8": [
+     19.05,
+     19.93,
+     20.12,
+     18.76,
+     20.69,
+     20.9,
+     22.17,
+     21.71
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "Biên gộp TTM",
+    "series": "grossMarginTTMPct",
+    "kind": "pct",
+    "better": "up",
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 21.4,
+    "qoq": 0.68,
+    "yoy": 1.94,
+    "last8": [
+     20.47,
+     20.14,
+     19.83,
+     19.46,
+     19.88,
+     20.16,
+     20.72,
+     21.4
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "Biên ròng TTM",
+    "series": "netMarginTTMPct",
+    "kind": "pct",
+    "better": "up",
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 5.88,
+    "qoq": 0.32,
+    "yoy": 1.96,
+    "last8": [
+     2.77,
+     3.14,
+     3.4,
+     3.92,
+     4.51,
+     4.93,
+     5.56,
+     5.88
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "ROE TTM",
+    "series": "roeTTMPct",
+    "kind": "pct",
+    "better": "up",
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 27.83,
+    "qoq": -2.24,
+    "yoy": 8.05,
+    "last8": [
+     14.5,
+     15.72,
+     17.22,
+     19.78,
+     23.08,
+     25.25,
+     30.07,
+     27.83
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "ROA TTM",
+    "series": "roaTTMPct",
+    "kind": "pct",
+    "better": "up",
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 12.49,
+    "qoq": 1.75,
+    "yoy": 4.55,
+    "last8": [
+     5.72,
+     6.43,
+     6.62,
+     7.94,
+     9.16,
+     10.57,
+     10.74,
+     12.49
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "EBITDA (Q)",
+    "series": "ebitda",
+    "kind": "bil",
+    "better": "up",
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 5029.88,
+    "qoq": 4.138,
+    "yoy": 66.568,
+    "last8": [
+     2165.11,
+     2766.37,
+     2892.68,
+     3019.71,
+     3315.86,
+     4136.96,
+     4830.01,
+     5029.88
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "Nợ vay",
+    "series": "debt",
+    "kind": "bil",
+    "better": "down",
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 27773.99,
+    "qoq": -4.522,
+    "yoy": -3.245,
+    "last8": [
+     27300.25,
+     26222.19,
+     31537.97,
+     28705.63,
+     29930.94,
+     28100.65,
+     29089.56,
+     27773.99
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "Nợ vay/Tổng nguồn vốn",
+    "series": "debtOverTotalCapitalPct",
+    "kind": "pct",
+    "better": "down",
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 25.86,
+    "qoq": -1.87,
+    "yoy": -9.89,
+    "last8": [
+     38.76,
+     36.08,
+     38.94,
+     35.75,
+     35.66,
+     33.46,
+     27.73,
+     25.86
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "Tiền & tiền gửi (cashBank)",
+    "series": "cashBank",
+    "kind": "bil",
+    "better": null,
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 63035.07,
+    "qoq": 18.247,
+    "yoy": 56.748,
+    "last8": [
+     34221.77,
+     35048.73,
+     41183.32,
+     40214.29,
+     41639.35,
+     49348.97,
+     53307.86,
+     63035.07
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "Hàng tồn kho",
+    "series": "inventory",
+    "kind": "bil",
+    "better": null,
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 35053.8,
+    "qoq": 13.535,
+    "yoy": 45.444,
+    "last8": [
+     22244.68,
+     22808.48,
+     23691.72,
+     24101.28,
+     27266.85,
+     27600.71,
+     30874.91,
+     35053.8
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "Tồn kho/Tổng TS",
+    "series": "inventoryOverTotalAssetsPct",
+    "kind": "pct",
+    "better": null,
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 32.64,
+    "qoq": 3.21,
+    "yoy": 2.62,
+    "last8": [
+     31.58,
+     31.38,
+     29.25,
+     30.02,
+     32.48,
+     32.86,
+     29.43,
+     32.64
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "XDCB dở dang",
+    "series": "constructionWip",
+    "kind": "bil",
+    "better": null,
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 45.33,
+    "qoq": 296.241,
+    "yoy": -40.465,
+    "last8": [
+     24.53,
+     56.35,
+     106.49,
+     76.14,
+     90.9,
+     130.92,
+     11.44,
+     45.33
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "Người mua trả trước NH",
+    "series": "buyerAdvancesShort",
+    "kind": "bil",
+    "better": null,
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 387.39,
+    "qoq": 76.544,
+    "yoy": 117.549,
+    "last8": [
+     90.97,
+     74.35,
+     91.48,
+     178.07,
+     210.36,
+     192.52,
+     219.43,
+     387.39
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "Nợ chiếm dụng",
+    "series": "appropriatedDebt",
+    "kind": "bil",
+    "better": null,
+    "period": "2026Q3",
+    "suspect": false,
+    "value": 27222.94,
+    "qoq": -31.036,
+    "yoy": 37.589,
+    "last8": [
+     15015.95,
+     16787.91,
+     19447.26,
+     19785.67,
+     20838.56,
+     19960.56,
+     39474.08,
+     27222.94
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "LCTT HĐKD (Q)",
+    "series": "operating",
+    "kind": "bil",
+    "better": "up",
+    "period": "2026Q3",
+    "suspect": false,
+    "value": -531.28,
+    "qoq": -122.308,
+    "yoy": -119.14,
+    "last8": [
+     128.44,
+     2489.53,
+     1442.67,
+     2775.82,
+     -611.87,
+     1193.25,
+     2381.59,
+     -531.28
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   },
+   {
+    "label": "LCTT HĐĐT (Q)",
+    "series": "investing",
+    "kind": "bil",
+    "better": null,
+    "period": "2026Q3",
+    "suspect": false,
+    "value": -7422.73,
+    "qoq": -128.747,
+    "yoy": -829.786,
+    "last8": [
+     -8018.0,
+     -3697.9,
+     -3557.92,
+     1017.11,
+     -422.07,
+     190.06,
+     -3244.95,
+     -7422.73
+    ],
+    "last8_periods": [
+     "2024Q4",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2025Q4",
+     "2026Q1",
+     "2026Q2",
+     "2026Q3"
+    ]
+   }
+  ],
+  "derived": {
+   "netDebt": -35261.08,
+   "netDebtToEquityPct": -74.682,
+   "netDebtCashOnly": 21317.94,
+   "netDebtCashOnlyToEquityPct": 45.151,
+   "equityApprox": 47214.74,
+   "charterCapitalYoYPct": -0.18,
+   "ocfTTM": 2431.69,
+   "priorOcfTTM": 6836.46,
+   "investingTTM": -10899.69,
+   "cashFlowAfterInvestingTTM": -8468.0,
+   "ocfToNetProfitTTM": 0.218,
+   "priorOcfToNetProfitTTM": 1.176,
+   "inventoryDaysProxy": 70.775,
+   "inventoryDaysProxyYoYDelta": 0.618,
+   "receivableDaysProxy": 12.359,
+   "receivableDaysProxyYoYDelta": -12.72,
+   "inventoryVsRevenueGrowthGapPp": 17.123,
+   "inventoryChangeQoQ": 4178.89,
+   "receivablesChangeQoQ": 1428.17,
+   "ebitOverFinExpenseTTM": 9.123,
+   "ebtToParentProfitResidualQ": 1144.82,
+   "ebtToParentProfitResidualQYoYDelta": 743.37,
+   "operatingProfitQ": 3541.86,
+   "operatingProfitQYoYDelta": 1753.92,
+   "financialProfitQ": 706.13,
+   "financialProfitQYoYDelta": 303.63,
+   "otherProfitQ": -8.9,
+   "otherProfitQYoYDelta": 9.19,
+   "ebtQ": 4239.09,
+   "ebtQYoYDelta": 2066.74,
+   "ebtBridgeResidualQ": 0.0,
+   "ebtBridgeResidualQYoYDelta": 0.0,
+   "netProfitTTMYoYPct": 92.361,
+   "netProfitTTMQoQPct": 13.426,
+   "revenueTTMYoYPct": 28.321
+  },
+  "ytd": {
+   "netRevenue": {
+    "label": "9T/2026",
+    "value": 147826.81,
+    "prev": 113607.44,
+    "yoyPct": 30.121
+   },
+   "netProfitParent": {
+    "label": "9T/2026",
+    "value": 9111.25,
+    "prev": 4964.99,
+    "yoyPct": 83.51
+   }
+  },
+  "one_offs": [],
+  "bs_events": [
+   "2025Q2: Vốn điều lệ 14,622 → 14,797 tỷ (+1.2%); LNST quý 1,648, Δquỹ&LNGPP +164 → chưa khớp chuyển từ LNGPP; cần thuyết minh vốn (cần tin DN)",
+   "2025Q4: Vốn điều lệ 14,797 → 14,697 tỷ (-0.7%); LNST quý 2,069, Δquỹ&LNGPP +1,288 → chưa rõ nguyên nhân giảm vốn (cần tin DN)",
+   "2026Q1: Phải thu -8,045 ↔ Tiền +7,710 tỷ (biến động đồng thời, chưa xác nhận luồng chuyển)",
+   "2026Q3: Tài sản khác -13,094 ↔ Tiền +9,727 tỷ (biến động đồng thời, chưa xác nhận luồng chuyển)",
+   "2026Q3: lợi ích CĐ thiểu số 672→5,181 tỷ — đối chiếu kết quả, vốn và thay đổi sở hữu tại công ty con; cần thuyết minh",
+   "2026Q3: cashBank 63,035 vs tiền cuối kỳ LCTT 6,456 tỷ → chênh ~56,579 tỷ, có thể gồm tiền gửi có kỳ hạn, đầu tư ngắn hạn và khoản cho vay; đối chiếu thuyết minh; Δ(TSCĐ+XDCB) 4Q +39 tỷ; LCTT đầu tư 4Q -10,899.69 tỷ (SSTOCK quý); đối chiếu phạm vi và capex thực tế"
+  ],
+  "cashReconciliation": {
+   "checks": [
+    {
+     "year": 2023,
+     "periods": [
+      "2023Q1",
+      "2023Q2",
+      "2023Q3",
+      "2023Q4"
+     ],
+     "field": "operating",
+     "sumQuarter": 3435.82,
+     "annual": 3435.83,
+     "delta": -0.01,
+     "tolerance": 68.717,
+     "mismatch": false
+    },
+    {
+     "year": 2023,
+     "periods": [
+      "2023Q1",
+      "2023Q2",
+      "2023Q3",
+      "2023Q4"
+     ],
+     "field": "investing",
+     "sumQuarter": -10831.28,
+     "annual": -10831.29,
+     "delta": 0.01,
+     "tolerance": 216.626,
+     "mismatch": false
+    },
+    {
+     "year": 2023,
+     "periods": [
+      "2023Q1",
+      "2023Q2",
+      "2023Q3",
+      "2023Q4"
+     ],
+     "field": "financing",
+     "sumQuarter": 7699.78,
+     "annual": 7699.78,
+     "delta": 0.0,
+     "tolerance": 153.996,
+     "mismatch": false
+    },
+    {
+     "year": 2024,
+     "periods": [
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4"
+     ],
+     "field": "operating",
+     "sumQuarter": 8517.34,
+     "annual": 8517.33,
+     "delta": 0.01,
+     "tolerance": 170.347,
+     "mismatch": false
+    },
+    {
+     "year": 2024,
+     "periods": [
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4"
+     ],
+     "field": "investing",
+     "sumQuarter": -11743.3,
+     "annual": -11743.29,
+     "delta": -0.01,
+     "tolerance": 234.866,
+     "mismatch": false
+    },
+    {
+     "year": 2024,
+     "periods": [
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4"
+     ],
+     "field": "financing",
+     "sumQuarter": 2757.47,
+     "annual": 2757.48,
+     "delta": -0.01,
+     "tolerance": 55.15,
+     "mismatch": false
+    },
+    {
+     "year": 2025,
+     "periods": [
+      "2025Q1",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4"
+     ],
+     "field": "operating",
+     "sumQuarter": 6096.15,
+     "annual": 6096.94,
+     "delta": -0.79,
+     "tolerance": 121.939,
+     "mismatch": false
+    },
+    {
+     "year": 2025,
+     "periods": [
+      "2025Q1",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4"
+     ],
+     "field": "investing",
+     "sumQuarter": -6660.78,
+     "annual": -6661.58,
+     "delta": 0.8,
+     "tolerance": 133.232,
+     "mismatch": false
+    },
+    {
+     "year": 2025,
+     "periods": [
+      "2025Q1",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4"
+     ],
+     "field": "financing",
+     "sumQuarter": 667.17,
+     "annual": 667.17,
+     "delta": 0.0,
+     "tolerance": 13.343,
+     "mismatch": false
+    }
+   ],
+   "missingYears": [],
+   "suspect": {
+    "currentTTM": [],
+    "priorTTM": []
+   },
+   "vendorExcluded": {},
+   "metricSources": {
+    "ocfTTM": "sstock_quarterly",
+    "priorOcfTTM": "sstock_quarterly",
+    "investingTTM": "sstock_quarterly",
+    "cashFlowAfterInvestingTTM": "sstock_quarterly",
+    "ocfToNetProfitTTM": "sstock_quarterly",
+    "priorOcfToNetProfitTTM": "sstock_quarterly"
+   }
+  },
+  "charterCapital_latest": 14770.35,
+  "annual": {
+   "years": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rows": {
+    "netRevenue": [
+     86516.29,
+     102174.24,
+     108546.02,
+     122958.11,
+     133404.78,
+     118279.79,
+     134341.15,
+     156457.83
+    ],
+    "netProfitParent": [
+     2878.72,
+     3834.27,
+     3917.77,
+     4898.87,
+     4099.76,
+     167.67,
+     3721.87,
+     7036.63
+    ],
+    "grossMarginPct": [
+     17.68,
+     19.07,
+     22.07,
+     22.47,
+     23.13,
+     19.04,
+     20.47,
+     19.36
+    ],
+    "netMarginPct": [
+     3.33,
+     3.75,
+     3.61,
+     3.98,
+     3.07,
+     0.14,
+     2.77,
+     4.5
+    ],
+    "roePct": [
+     38.68,
+     36.32,
+     28.38,
+     27.34,
+     18.51,
+     0.71,
+     14.5,
+     23.08
+    ],
+    "debt": [
+     7044.62,
+     14153.15,
+     16751.86,
+     24647.47,
+     16589.39,
+     25113.79,
+     27300.25,
+     29930.94
+    ],
+    "operating": [
+     2261.13,
+     -1286.08,
+     10792.43,
+     171.39,
+     7976.3,
+     3435.83,
+     8517.33,
+     6096.94
+    ]
+   }
+  },
+  "annual_dataQuality": [],
+  "dataQuality": []
+ },
+ "valuation": {
+  "snapshot": {
+   "pe": 8.976,
+   "pb": 2.128,
+   "eps": 7576.091,
+   "roe": 27.834,
+   "roa": 12.486,
+   "marketCap": 100347197848000,
+   "sharesOutstanding": 1475694086
+  },
+  "peSstock": 8.722,
+  "peSstockFrozenSince": "2026-07-24",
+  "pbSstock": 2.068,
+  "pbSstockFrozenSince": "2026-07-24",
+  "currentDate": "2026-12-22",
+  "historyLastDate": "2026-11-30",
+  "pe": {
+   "current": 8.98,
+   "avg3Y": 60.29,
+   "median10y": 17.23,
+   "mean10y": 30.902,
+   "std10y": 60.961,
+   "min10y": 6.96,
+   "max10y": 427.42,
+   "pctile10y": 0.833,
+   "negative_months": 0,
+   "outlier_months": [
+    "2023-10-31",
+    "2023-11-30",
+    "2023-12-29",
+    "2024-01-31",
+    "2024-02-29",
+    "2024-03-29",
+    "2024-04-26",
+    "2024-05-31",
+    "2024-06-28"
+   ],
+   "avg3Y_distorted": true
+  },
+  "pb": {
+   "current": 2.13,
+   "avg3Y": 3.26,
+   "median10y": 3.815,
+   "mean10y": 4.175,
+   "std10y": 1.522,
+   "min10y": 2.18,
+   "max10y": 8.52,
+   "pctile10y": 0.0,
+   "outlier_months": [],
+   "avg3Y_distorted": false
+  },
+  "bookBasisCheck": {
+   "period": "2026Q3",
+   "date": "2026-12-22",
+   "vendorBvpsDong": 31958.0,
+   "approxBvpsDong": 31994.937,
+   "approxPb": 2.125,
+   "gapPct": -0.115,
+   "mismatch": false
+  },
+  "implied_price": {
+   "at_pe_median10y": 130.472,
+   "at_pb_avg3Y": 104.075,
+   "at_pb_median10y": 121.793
+  },
+  "sector": {
+   "pe": 10.053,
+   "pb": 2.02,
+   "avg3YPe": 24.948,
+   "avg3YPb": 3.042,
+   "date": "2026-12-22"
+  },
+  "pe_vs_sector_pct": -10.675,
+  "pb_vs_sector_pct": 5.421,
+  "sector_pe_disc_rank": 7,
+  "n_sectors": 42,
+  "market": {
+   "pe": 10.19,
+   "pe_avg3Y": 13.19,
+   "pb": 1.78,
+   "pb_avg3Y": 1.89,
+   "date": "2026-12-22"
+  }
+ },
+ "sector": {
+  "rrg": {
+   "sectorName": "Bán lẻ",
+   "rs3": 56.098,
+   "rs6": 51.22,
+   "quadrant": "leading",
+   "vcr": 0.775,
+   "bubbleClass": "rut",
+   "breadthPct": 26.316,
+   "warning": false,
+   "totalMack": 19,
+   "stocksAboveMa50": 5,
+   "streakDays": 0,
+   "rank_rs3": 19.0,
+   "rank_rs6": 21.0,
+   "n_sectors": 42,
+   "warningEvents": {
+    "waveWeakening": false,
+    "waveBreadthDrop": false,
+    "qualityTrap": false,
+    "weakEntry": false
+   }
+  },
+  "top_sectors_rs3": [
+   {
+    "sectorName": "Vận tải du lịch & đường bộ",
+    "rs3": 100.0,
+    "rs6": 97.561,
+    "quadrant": "leading"
+   },
+   {
+    "sectorName": "Công nghiệp nặng",
+    "rs3": 97.561,
+    "rs6": 100.0,
+    "quadrant": "leading"
+   },
+   {
+    "sectorName": "Thiết bị điện & điện tử",
+    "rs3": 95.122,
+    "rs6": 87.805,
+    "quadrant": "leading"
+   },
+   {
+    "sectorName": "DV Du lịch & giải trí",
+    "rs3": 92.683,
+    "rs6": 95.122,
+    "quadrant": "leading"
+   },
+   {
+    "sectorName": "Sữa",
+    "rs3": 90.244,
+    "rs6": 73.171,
+    "quadrant": "leading"
+   }
+  ],
+  "quadrant_counts": {
+   "leading": 19,
+   "lagging": 19,
+   "weakening": 2,
+   "improving": 2
+  },
+  "fa": {
+   "netRevenue_share_ttm_pct": 49.054,
+   "stock_netRevenue_ttm_yoy_pct": 28.321,
+   "sector_netRevenue_ttm_yoy_pct": 23.155,
+   "netProfitParent_share_ttm_pct": 72.585,
+   "stock_netProfitParent_ttm_yoy_pct": 92.361,
+   "sector_netProfitParent_ttm_yoy_pct": 60.148,
+   "stock_grossMarginPct": 21.71,
+   "sector_grossMarginPct": 16.87,
+   "stock_netMarginPct": 5.88,
+   "sector_netMarginPct": 3.59,
+   "stock_grossMarginTTMPct": 21.4,
+   "sector_grossMarginTTMPct": 16.92,
+   "stock_netMarginTTMPct": 5.88,
+   "sector_netMarginTTMPct": 3.97,
+   "period": "2026Q3",
+   "companyCount": 19
+  },
+  "companyCount": 19,
+  "totalMarketCapBil": 154843.97,
+  "stock_cap_share_pct": 64.805
+ },
+ "peers": [
+  {
+   "symbol": "MWG",
+   "exchange": "HOSE",
+   "marketCapBil": 100347.2,
+   "rs3": 33.267,
+   "rs6": 47.8,
+   "quadrant": "lagging",
+   "vcr": 0.915,
+   "amfi": -0.103,
+   "gtgdAvg20_bil": 176.081,
+   "changePct": 1.04,
+   "inElite": false,
+   "pe": 8.976,
+   "pb": 2.128,
+   "roe": 27.834
+  },
+  {
+   "symbol": "FRT",
+   "exchange": "HOSE",
+   "marketCapBil": 26464.63,
+   "rs3": 82.306,
+   "rs6": 91.667,
+   "quadrant": "leading",
+   "vcr": 0.948,
+   "amfi": -0.044,
+   "gtgdAvg20_bil": 68.251,
+   "changePct": 0.817,
+   "inElite": false,
+   "pe": 19.478,
+   "pb": 5.511,
+   "roe": 34.084
+  },
+  {
+   "symbol": "DGW",
+   "exchange": "HOSE",
+   "marketCapBil": 8119.17,
+   "rs3": 19.417,
+   "rs6": 39.333,
+   "quadrant": "lagging",
+   "vcr": 0.531,
+   "amfi": -0.155,
+   "gtgdAvg20_bil": 27.112,
+   "changePct": 0,
+   "inElite": false,
+   "pe": 8.591,
+   "pb": 2.475,
+   "roe": 28.479
+  },
+  {
+   "symbol": "PET",
+   "exchange": "HOSE",
+   "marketCapBil": 7891.93,
+   "rs3": 86.879,
+   "rs6": 94.267,
+   "quadrant": "leading",
+   "vcr": 0.705,
+   "amfi": 0.014,
+   "gtgdAvg20_bil": 17.94,
+   "changePct": 0.791,
+   "inElite": false,
+   "pe": 28.111,
+   "pb": 3.159,
+   "roe": 14.804
+  },
+  {
+   "symbol": "PNJ",
+   "exchange": "HOSE",
+   "marketCapBil": 7010.59,
+   "rs3": 14.447,
+   "rs6": 1.333,
+   "quadrant": "lagging",
+   "vcr": 0.647,
+   "amfi": -0.08,
+   "gtgdAvg20_bil": 122.377,
+   "changePct": 3.008,
+   "inElite": false,
+   "pe": 4.149,
+   "pb": 0.56,
+   "roe": 13.406
+  }
+ ],
+ "market": {
+  "state": {
+   "date": "2026-12-22",
+   "state": "pressure",
+   "confidenceScore": 54.35,
+   "confidenceTier": "Medium",
+   "daysInCurrent": 98,
+   "breadthVn100Pct": 16,
+   "ddCount": 8,
+   "ddFlag": 0,
+   "lastTransition": {
+    "date": "2026-07-30",
+    "from": "downtrend",
+    "to": "pressure",
+    "reason": "ftd_fasttrack_D_to_P"
+   }
+  },
+  "latestFtd": {
+   "date": "2026-12-09",
+   "returns": 0.018,
+   "volume": 763754788,
+   "ddFlag": 0
+  },
+  "transitions": [
+   {
+    "date": "2026-07-30",
+    "from": "downtrend",
+    "to": "pressure",
+    "reason": "ftd_fasttrack_D_to_P",
+    "confidenceAtEvent": 41.6
+   },
+   {
+    "date": "2026-07-22",
+    "from": "pressure",
+    "to": "downtrend",
+    "reason": "shortcut_P_to_D_distance",
+    "confidenceAtEvent": 24.74
+   },
+   {
+    "date": "2026-03-27",
+    "from": "downtrend",
+    "to": "pressure",
+    "reason": "ftd_fasttrack_D_to_P",
+    "confidenceAtEvent": 38.48
+   },
+   {
+    "date": "2026-03-09",
+    "from": "pressure",
+    "to": "downtrend",
+    "reason": "shortcut_P_to_D_crash",
+    "confidenceAtEvent": 26.75
+   }
+  ],
+  "sentiment": {
+   "shortTerm": {
+    "score": 16,
+    "band": "Rất bi quan",
+    "chg_week": -5,
+    "chg_month": 11
+   },
+   "midTerm": {
+    "score": 15,
+    "band": "Rất bi quan",
+    "chg_week": 4,
+    "chg_month": -6
+   }
+  },
+  "diffusion": {
+   "smallCap": {
+    "score": 25,
+    "band": "Yếu",
+    "chg_week": -3,
+    "chg_month": 16
+   },
+   "midCap": {
+    "score": 21,
+    "band": "Yếu",
+    "chg_week": -8,
+    "chg_month": 13
+   },
+   "largeCap": {
+    "score": 6,
+    "band": "Yếu",
+    "chg_week": -5,
+    "chg_month": -3
+   },
+   "leader": "Vốn hóa nhỏ"
+  }
+ },
+ "signals": {
+  "groups": [
+   {
+    "group": "Xu hướng giá",
+    "score": -2,
+    "checks": [
+     {
+      "check": "Giá vs MA50",
+      "value": false,
+      "pt": -1,
+      "rule": "+1 trên MA50 / -1 dưới",
+      "available": true
+     },
+     {
+      "check": "Giá vs MA200",
+      "value": false,
+      "pt": -1,
+      "rule": "+1 trên MA200 / -1 dưới",
+      "available": true
+     },
+     {
+      "check": "MA50 dốc 20 phiên %",
+      "value": -1.92,
+      "pt": -1,
+      "rule": "+1 ≥+1% / -1 ≤-1%",
+      "available": true
+     }
+    ]
+   },
+   {
+    "group": "Động lượng",
+    "score": -1,
+    "checks": [
+     {
+      "check": "RSI14",
+      "value": 40.39,
+      "pt": 0,
+      "rule": "+1 55–70 / -1 <40 hoặc >80",
+      "available": true
+     },
+     {
+      "check": "MACD vs signal & 0",
+      "value": -0.83,
+      "pt": -1,
+      "rule": "+1 MACD>signal và >0 / -1 MACD<signal và <0",
+      "available": true
+     },
+     {
+      "check": "Hiệu suất 3T vs VNINDEX (pp)",
+      "value": 4.24,
+      "pt": 0,
+      "rule": "+1 ≥+5pp / -1 ≤-5pp",
+      "available": true
+     }
+    ]
+   },
+   {
+    "group": "Sức mạnh tương đối",
+    "score": -2,
+    "checks": [
+     {
+      "check": "Góc phần tư RRG",
+      "value": "lagging",
+      "pt": -2,
+      "rule": "leading +2, improving +1, weakening -1, lagging -2",
+      "available": true
+     },
+     {
+      "check": "RS6 (Sức mạnh trung hạn)",
+      "value": 47.8,
+      "pt": 0,
+      "rule": "+1 ≥70 / -1 ≤30",
+      "available": true
+     },
+     {
+      "check": "RS3 thay đổi 5 phiên",
+      "value": -5.59,
+      "pt": -1,
+      "rule": "+1 ≥+5 / -1 ≤-5",
+      "available": true
+     }
+    ]
+   },
+   {
+    "group": "Dòng tiền",
+    "score": -2,
+    "checks": [
+     {
+      "check": "VCR",
+      "value": 0.92,
+      "pt": 0,
+      "rule": "+1 ≥1.0 / -1 <0.8",
+      "available": true
+     },
+     {
+      "check": "AMFI",
+      "value": -0.1,
+      "pt": -1,
+      "rule": "+1 >0.05 / -1 <-0.05",
+      "available": true
+     },
+     {
+      "check": "Khối ngoại ròng 20 phiên (tỷ)",
+      "value": -5.12,
+      "pt": -1,
+      "rule": "+1 mua ròng / -1 bán ròng",
+      "available": true
+     },
+     {
+      "check": "Mua-bán chủ động 20 phiên (tỷ)",
+      "value": -364.26,
+      "pt": -1,
+      "rule": "+1 >0 / -1 <0",
+      "available": true
+     },
+     {
+      "check": "Phân kỳ giảm AMFI (bear20)",
+      "value": false,
+      "pt": 0,
+      "rule": "-1 nếu đang active",
+      "available": true
+     }
+    ]
+   },
+   {
+    "group": "Tăng trưởng",
+    "score": 2,
+    "checks": [
+     {
+      "check": "LNST TTM YoY %",
+      "value": 92.36,
+      "pt": 1,
+      "rule": "+1 ≥15% / -1 ≤0%",
+      "available": true
+     },
+     {
+      "check": "Doanh thu TTM YoY %",
+      "value": 28.32,
+      "pt": 1,
+      "rule": "+1 ≥10% / -1 ≤0%",
+      "available": true
+     }
+    ]
+   },
+   {
+    "group": "Chất lượng",
+    "score": 1,
+    "checks": [
+     {
+      "check": "ROE TTM %",
+      "value": 27.83,
+      "pt": 1,
+      "rule": "+1 ≥15% / -1 ≤8%",
+      "available": true
+     },
+     {
+      "check": "Nợ vay ròng/VCSH %",
+      "value": -74.68,
+      "pt": 1,
+      "rule": "+1 ≤30% / -1 ≥100%",
+      "available": true
+     },
+     {
+      "check": "CFO TTM / LNST TTM",
+      "value": 0.22,
+      "pt": -1,
+      "rule": "+1 ≥0.8 / -1 ≤0.3",
+      "available": true
+     }
+    ]
+   },
+   {
+    "group": "Định giá",
+    "score": 2,
+    "checks": [
+     {
+      "check": "P/E / trung vị 10N (P/E>0)",
+      "value": 0.52,
+      "pt": 1,
+      "rule": "+1 ≤0.8x / -1 ≥1.2x",
+      "available": true
+     },
+     {
+      "check": "P/B percentile 10 năm",
+      "value": 0.0,
+      "pt": 1,
+      "rule": "+1 ≤20 / -1 ≥80",
+      "available": true
+     },
+     {
+      "check": "P/E vs ngành %",
+      "value": -10.67,
+      "pt": 0,
+      "rule": "+1 rẻ hơn ≥20% / -1 đắt hơn ≥30%",
+      "available": true
+     }
+    ]
+   },
+   {
+    "group": "Bối cảnh thị trường & ngành",
+    "score": 0,
+    "checks": [
+     {
+      "check": "Trạng thái thị trường",
+      "value": "pressure",
+      "pt": 0,
+      "rule": "uptrend +1 / pressure 0 / downtrend -1",
+      "available": true
+     },
+     {
+      "check": "Góc phần tư RRG ngành",
+      "value": "leading",
+      "pt": 1,
+      "rule": "leading/improving +1, weakening/lagging -1",
+      "available": true
+     },
+     {
+      "check": "Tâm lý trung hạn",
+      "value": 15,
+      "pt": -1,
+      "rule": "+1 ≥60 / -1 ≤25",
+      "available": true
+     }
+    ]
+   }
+  ],
+  "total": -2,
+  "max": 16,
+  "verdict": "Trung tính",
+  "subtotals": {
+   "Kỹ thuật & dòng tiền": -7,
+   "Cơ bản & định giá": 5,
+   "Bối cảnh": 0
+  },
+  "coverage": {
+   "Xu hướng giá": {
+    "available": 3,
+    "total": 3
+   },
+   "Động lượng": {
+    "available": 3,
+    "total": 3
+   },
+   "Sức mạnh tương đối": {
+    "available": 3,
+    "total": 3
+   },
+   "Dòng tiền": {
+    "available": 5,
+    "total": 5
+   },
+   "Tăng trưởng": {
+    "available": 2,
+    "total": 2
+   },
+   "Chất lượng": {
+    "available": 3,
+    "total": 3
+   },
+   "Định giá": {
+    "available": 3,
+    "total": 3
+   },
+   "Bối cảnh thị trường & ngành": {
+    "available": 3,
+    "total": 3
+   }
+  },
+  "growthSensitivity": null
+ }
+}

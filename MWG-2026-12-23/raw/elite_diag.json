@@ -1,0 +1,79 @@
+{
+  "tool": "get_elite_diagnostic",
+  "args": {
+    "symbol": "MWG"
+  },
+  "isError": false,
+  "data": {
+    "symbol": "MWG",
+    "asOf": "2026-12-22",
+    "isHose": true,
+    "sectorId": 1,
+    "hasData": true,
+    "openEpisode": null,
+    "session": {
+      "date": "2026-12-22",
+      "pillars": 2,
+      "isSuper": false,
+      "pillarsPassed": {
+        "rs": false,
+        "vcr": false,
+        "amfi": false,
+        "tier1": true,
+        "noBear": true
+      },
+      "missingPillars": [
+        "RS (rs3≥80 ∧ rs6≥60)",
+        "VCR (≥1.0)",
+        "AMFI (>0)"
+      ],
+      "guardsTripped": [
+        {
+          "guard": 9,
+          "label": "Đang trong cooldown sau guard-5 (20 phiên)",
+          "detail": "cooldown đang hiệu lực tại phiên này"
+        }
+      ],
+      "inExitCooldown": false,
+      "reentryBlocked": false,
+      "values": {
+        "rs3": 33.27,
+        "rs6": 47.8,
+        "vcr": 0.92,
+        "amfi": -0.103,
+        "gtgd20": 176.08,
+        "bear20": false,
+        "bigUp10p": 0,
+        "priceUp5p": -3.41,
+        "dd30p": -8.11,
+        "dd20p": -3.95,
+        "da5": -5.93
+      }
+    },
+    "persistence": {
+      "needed": 3,
+      "qualifyingOfLast3": 0,
+      "sessions": [
+        {
+          "date": "2026-12-18",
+          "pillars": 2,
+          "blocked": true
+        },
+        {
+          "date": "2026-12-21",
+          "pillars": 2,
+          "blocked": true
+        },
+        {
+          "date": "2026-12-22",
+          "pillars": 2,
+          "blocked": true
+        }
+      ]
+    },
+    "notEliteReasons": [
+      "Chỉ đạt 2/5 trục — điều kiện vào yêu cầu đủ 5/5 (thiếu: RS (rs3≥80 ∧ rs6≥60); VCR (≥1.0); AMFI (>0)).",
+      "Guard-9: Đang trong cooldown sau guard-5 (20 phiên) — cooldown đang hiệu lực tại phiên này."
+    ]
+  }
+}

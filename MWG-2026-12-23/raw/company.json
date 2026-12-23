@@ -1,0 +1,32 @@
+{
+  "tool": "get_company_tool",
+  "args": {
+    "symbol": "MWG"
+  },
+  "isError": false,
+  "data": {
+    "code": "MWG",
+    "url": "http://www.mwg.vn",
+    "sector_id": 1,
+    "id": 884,
+    "exchange": "HOSE",
+    "mack": "MWG",
+    "name": "Công ty Cổ phần Đầu tư Thế Giới Di Động",
+    "nameEn": "Mobile World Investment Corporation",
+    "nameShort": "CTCP DT THE GIOI DI DONG",
+    "address": "",
+    "website": "http://www.mwg.vn",
+    "firstDate": "2014-07-14 00:00:00",
+    "updatedDate": "2024-03-30 14:58:36",
+    "sector0Name": "Bán lẻ",
+    "sectorId": 1,
+    "isActive": false,
+    "businessModal": "MWG.pdf",
+    "urlYoutube": "https://www.youtube.com/watch?v=K88RAsg5swU",
+    "isRanking": true,
+    "sectorName": "Bán lẻ",
+    "sectorUrlShort": "ban-le",
+    "sector": "Bán lẻ",
+    "sectorModal": "sector_1_modal.pdf"
+  }
+}
