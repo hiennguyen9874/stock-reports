@@ -1,0 +1,32 @@
+{
+  "tool": "get_company_tool",
+  "args": {
+    "symbol": "ACB"
+  },
+  "isError": false,
+  "data": {
+    "code": "ACB",
+    "url": "www.acb.com.vn",
+    "sector_id": 24,
+    "id": 14,
+    "exchange": "HOSE",
+    "mack": "ACB",
+    "name": "Ngân hàng Thương mại Cổ phần Á Châu",
+    "nameEn": "Asia Commercial Joint Stock Bank",
+    "nameShort": "NGAN HANG TMCP A CHAU",
+    "address": "",
+    "website": "www.acb.com.vn",
+    "firstDate": "2020-12-09 00:00:00",
+    "updatedDate": "2024-03-30 14:58:36",
+    "sector0Name": "Ngân hàng",
+    "sectorId": 24,
+    "isActive": false,
+    "businessModal": "ACB.pdf",
+    "urlYoutube": null,
+    "isRanking": true,
+    "sectorName": "Ngân hàng",
+    "sectorUrlShort": "ngan-hang",
+    "sector": "Ngân hàng",
+    "sectorModal": "sector_24_modal.pdf"
+  }
+}

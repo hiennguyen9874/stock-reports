@@ -1,0 +1,200 @@
+{
+  "tool": "get_sector_companies",
+  "args": {
+    "sector": "24"
+  },
+  "isError": false,
+  "data": {
+    "sector": {
+      "id": 24,
+      "name": "Ngân hàng",
+      "companyCount": 29
+    },
+    "structure": "bank",
+    "totalMarketCap": 2411240.35,
+    "companies": [
+      {
+        "code": "VCB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Ngoại Thương Việt Nam",
+        "marketCap": 379347.65
+      },
+      {
+        "code": "CTG",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Công Thương Việt Nam",
+        "marketCap": 222522.96
+      },
+      {
+        "code": "BID",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Đầu tư và Phát triển Việt Nam",
+        "marketCap": 216999.17
+      },
+      {
+        "code": "TCB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Kỹ Thương Việt Nam",
+        "marketCap": 206209.5
+      },
+      {
+        "code": "VPB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Việt Nam Thịnh Vượng",
+        "marketCap": 190500
+      },
+      {
+        "code": "MBB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Quân Đội",
+        "marketCap": 179701.04
+      },
+      {
+        "code": "HDB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Phát triển Thành phố Hồ Chí Minh",
+        "marketCap": 131438.56
+      },
+      {
+        "code": "STB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng thương mại cổ phần Sài Gòn Tài Lộc",
+        "marketCap": 126875.02
+      },
+      {
+        "code": "ACB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Á Châu",
+        "marketCap": 112025.34
+      },
+      {
+        "code": "LPB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam",
+        "marketCap": 96937.3
+      },
+      {
+        "code": "MSB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam",
+        "marketCap": 74880
+      },
+      {
+        "code": "SHB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Sài Gòn – Hà Nội",
+        "marketCap": 55085.87
+      },
+      {
+        "code": "SSB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Đông Nam Á",
+        "marketCap": 51338.24
+      },
+      {
+        "code": "VIB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Quốc tế Việt Nam",
+        "marketCap": 48746.79
+      },
+      {
+        "code": "NVB",
+        "exchange": "HNX",
+        "name": "Ngân hàng Thương mại cổ phần Quốc Dân",
+        "marketCap": 48548.9
+      },
+      {
+        "code": "ABB",
+        "exchange": "UPCOM",
+        "name": "NHTMCP An Binh",
+        "marketCap": 39044.75
+      },
+      {
+        "code": "TPB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Tiên Phong",
+        "marketCap": 38281.62
+      },
+      {
+        "code": "OCB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Phương Đông",
+        "marketCap": 30931.35
+      },
+      {
+        "code": "EIB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Xuất Nhập khẩu Việt Nam",
+        "marketCap": 27661.4
+      },
+      {
+        "code": "NAB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Nam Á",
+        "marketCap": 25797.93
+      },
+      {
+        "code": "KLB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Kiên Long",
+        "marketCap": 19398.8
+      },
+      {
+        "code": "BAB",
+        "exchange": "HNX",
+        "name": "Ngân hàng Thương mại Cổ phần Bắc Á",
+        "marketCap": 17288.26
+      },
+      {
+        "code": "VBB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Việt Nam Thương Tín",
+        "marketCap": 16806.32
+      },
+      {
+        "code": "PCB",
+        "exchange": "UPCOM",
+        "name": "Cổ phiếu Ngân hàng Thương mại cổ phần Đại chúng Việt Nam",
+        "marketCap": 12712.29
+      },
+      {
+        "code": "BVB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại Cổ phần Bản Việt",
+        "marketCap": 10496.5
+      },
+      {
+        "code": "TIN",
+        "exchange": "UPCOM",
+        "name": "CTCP Tai chinh Co phan Tin Viet",
+        "marketCap": 9015.55
+      },
+      {
+        "code": "VAB",
+        "exchange": "HOSE",
+        "name": "Ngân hàng Thương mại cổ phần Việt Á",
+        "marketCap": 8326.15
+      },
+      {
+        "code": "PGB",
+        "exchange": "UPCOM",
+        "name": "Ngân hàng thương mại cổ phần Thịnh Vượng và Phát triển",
+        "marketCap": 8297.4
+      },
+      {
+        "code": "SGB",
+        "exchange": "UPCOM",
+        "name": "NHTM CP Sai Gon Cong Thuong",
+        "marketCap": 6025.69
+      }
+    ],
+    "notes": [
+      "Danh sách ĐẦY ĐỦ 29 công ty đang niêm yết của ngành 'Ngân hàng' — đúng rổ mà get_sector_fa cộng gộp để ra số liệu ngành.",
+      "Mọi chart của ngành đều dùng chung rổ này; không có danh sách riêng theo từng chỉ tiêu (tồn kho, nợ vay, LNST công ty mẹ, biên lợi nhuận gộp, tổng tài sản…).",
+      "marketCap = vốn hóa HIỆN TẠI, đơn vị tỷ đồng, sắp xếp giảm dần.",
+      "Tất cả các mã đều có số liệu vốn hóa.",
+      "Một mã có thể chưa có báo cáo tài chính ở một kỳ cụ thể — khi đó mã đó đóng góp 0 vào kỳ ấy nhưng vẫn thuộc rổ ngành.",
+      "Tiêu chí vào rổ: công ty ĐANG NIÊM YẾT, được SSTOCK xếp hạng, mã 3 ký tự — nên rổ có thể khác danh sách mã của sàn."
+    ]
+  }
+}
